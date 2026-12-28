@@ -9,11 +9,11 @@
 
 <div align="left">
  
- 🔭 I’m currently working on **Interview Prep Bot**
+ 🔭 I’m currently working in Ilantus Services as a **Software Engineer**
  
- 🌱 I’m currently learning **Cloud Computing and IAM Concepts**
+ 🌱 I’m currently learning about **AI Security**
 
-💬 Ask me about **Python, Java, MySql**
+💬 Ask me about **PingOne AIC, PingOne DaVinci & AI Automation**
 
 <div align="left">
 <h2 align="left">Connect with me</h2>
@@ -45,7 +45,7 @@
 <h2 align="left">Languages & Tools</h2>
 <br/>
 <div align="left">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,python,c,java,mysql" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,python,mysql,pingidentity" />
 </div>
 
 
