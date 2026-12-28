@@ -45,9 +45,14 @@
 <h2 align="left">Languages & Tools</h2>
 <br/>
 <div align="left">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,python,mysql,pingidentity" />
+    <img src="https://skillicons.dev/icons?i=html,css,javascript,vscode,python,mysql" />
 </div>
 
+<h2 align="left">Cloud Technologies</h2>
+<br/>
+<div align="left">
+    <img src="https://skillicons.dev/icons?i=aws,oracle" />
+</div>
 
 <img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
 <div align="left">
