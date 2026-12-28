@@ -50,8 +50,26 @@
 
 <h2 align="left">Cloud Technologies</h2>
 <br/>
+
 <div align="left">
-    <img src="https://skillicons.dev/icons?i=aws,oracle" />
+    <img src="https://skillicons.dev/icons?i=aws,azure" height="55" alt="AWS" />
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://images.seeklogo.com/logo-png/40/1/oracle-corporation-logo-png_seeklogo-406359.png"
+         height="55"
+         alt="Oracle Cloud Infrastructure" />
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
+
+<h2 align="left">IAM Tools</h2>
+<br/>
+
+<div align="left">
+    <img src="https://www.pingidentity.com/content/dam/picr/nav/Ping-Logo-2.svg"
+         height="45" alt="Ping Identity" />
+    &nbsp;&nbsp;&nbsp;
+    <img src="https://www.google.com/s2/favicons?domain=sailpoint.com&sz=128"
+         height="45" alt="SailPoint" />
 </div>
 
 <img width="100%" src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif">
